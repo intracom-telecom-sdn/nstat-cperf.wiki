@@ -136,7 +136,7 @@ Parameters ```NSTAT_WORKSPACE, RESULTS_DIR``` are defined within the
 ```cperf_ci.sh``` script.
 
 
-![Test execution](images/cperf.png)
+![](images/cperf.png)
 
 ## Contact and Support
 
