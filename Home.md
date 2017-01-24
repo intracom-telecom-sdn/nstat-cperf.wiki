@@ -1,4 +1,3 @@
-Welcome to the nstat-cperf wiki!
 # NSTAT: Automated stress tests for OPFNV/Cperf project
 
 ## Overview
