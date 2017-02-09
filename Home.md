@@ -94,7 +94,7 @@ the system files as mentioned below
 
 ### Test execution sequence
 
-An exeample of a test execution sequence is shown in the figure below.
+An example of the test execution sequence is shown in the Figure below.
 
 Every cperf_ci.sh script and given the aforementioned ```*.json``` file will deploy
 the proper number of containers as defined in ```docker-compose.yml``` file.
@@ -113,11 +113,11 @@ which will be created out of the
   -  ```intracom/mtcbench:proxy```
 
 images. These images are prebuilt, and located
-under [hub.dockerhub/intracom](https://hub.docker.com/u/intracom/). All containers
-are interconnected with IPs defined within the ```docker-compose.yml```.
+under [hub.dockerhub/intracom](https://hub.docker.com/u/intracom/). Finally all
+containers are interconnected with IPs defined within the ```docker-compose.yml```.
 
 Once the docker containers are up and running, the test input ```*.json``` is copied
-on to the NSTAT container
+on to the NSTAT container. See section in ```cperf_ci.sh``` where
 
 ```bash
 docker cp $CONFIG_FILENAME.json nstat:$NSTAT_WORKSPACE
